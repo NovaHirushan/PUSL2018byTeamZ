@@ -3,7 +3,7 @@
 ## Foundations & Special Thanks
 This entire codebase stands on the strong shoulders of some courses & docs. <br>
 `(Warning: Because course syllabi & online documentations evolve daily in this VUCA world, specific versions or materials may differ slightly at the time of your checking; the exact referred dates are documented alongside each source)` <br>
-
+<br>
 Technical <br>
 +**`learnpython.org`(https://learnpython.org/) & Codecademy (https://www.codecademy.com/learn/learn-python-3)** *(referred: Winter 2016)* <br>
 +**AP College Stats (https://www.khanacademy.org/)** *(referred: 2019)* <br>
